@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-healthcare-command-center",
+  "iv": "MqeGfsjfQeQpGTJd",
+  "authTag": "VVLlSBGdid8qj_aYaR5RBg",
+  "ciphertext": "nVzYJyyiMHJjsMzCsBdKe9jho782_YG5yoyAmJKm-h7YKoRqZHbfUjj44sl6XdcjelgwRpQdhlOd3zS5IfkfB9q6DzYv7wcVM0TGS5t1eJx5XM6wJyMNtCwXJG0WqrR-H6LEsQH_YelrPsGa6vc7mJpfm6eftND4n-l_rNpKWjzmYxbzT6cvFm7HgklqWtFSfbd3qNf0oJhecCa0wrwCpZuxno1MPFkvtDvxD9mcyYtsMg67LPK3ltd5O8ntR9-H9ZF0s9E2VpYW_vHcRCxMZCGzI4x0n2dB7LCoGNCmo7MbT0-DZ1sGNiObOax2b3xjso4vAglB_cfXz6yOie4S4we6mRfIBfqHnbrpfsTcd8Qkv31O9cmayRdTdjgfnXLvxrc7iXuFgJjQmTmp58Hms0vYTahutd8D-aPdQD8K6OWyhUGbiars7_HYfMhto2c0HAPr-d5_0adz0hwzJ4tDfNfK8vmKuhwQmiTkF_Yj5i9_a0L6kIx4pnes76SPwEvLjqgYkSoBII0Bmk45p1flCr4HL55ff12ZfBIoqTFEdE9iQFtdSdYZo6zBQUr4syf75-UpYZVv6HfXSw0Z1N-E33wj3uevq9HYiuvuLN-KPOhc8ssBMWBRYx0OhteAK1s3veETRRYO7iyJTC4Q3fY_KKMRMhJooNzuNG75qwiI--S6-gNI1eBjA8OkRNP0OsvUMp3P_PWM2P7_Sv60eVo5Jh2qxHvZTw3JmmnhUw8j6g5pYMzilaAL7kyHFF1mRywJDCMAORqb8sj8tynSfQ",
+  "encryptedAt": "2026-12-11T08:04:04.925Z"
+}
